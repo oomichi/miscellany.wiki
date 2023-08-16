@@ -1,5 +1,3 @@
-t5-baseモデルをLLaMA（llama-7b-q）モデルに切り替えることがあったので、LLaMAについて調べる。
-
 LLaMA (Large Language Model Meta AI)
 ---
 2023年2月に公開されたMeta社が開発している研究者向けの大規模言語モデル
