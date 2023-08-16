@@ -1,0 +1,14 @@
+LLaMA (Large Language Model Meta AI)
+---
+2023年2月に公開されたMeta社が開発している研究者向けの大規模言語モデル
+
+- https://ai.meta.com/blog/large-language-model-llama-meta-ai/
+- https://github.com/facebookresearch/llama
+
+パラメータ数により、4つのモデル
+- 7B（70億）
+- 13B（130億）
+- 30B（300億）
+- 65B（650億）
+
+
