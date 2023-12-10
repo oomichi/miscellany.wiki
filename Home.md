@@ -4,3 +4,4 @@ Welcome to the miscellany wiki!
 ---
 
 * [[LLaMA]]
+* [[読書/熟睡者]]
