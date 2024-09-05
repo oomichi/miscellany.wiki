@@ -3,6 +3,7 @@ Welcome to the miscellany wiki!
 学んだことを随時メモ
 ---
 
+* [[Azure Marketplace]]
 * [[LLaMA]]
 * [[読書/クラウドアプリケーション10の設計原則]]
 * [[読書/熟睡者]]
