@@ -5,6 +5,7 @@ Welcome to the miscellany wiki!
 
 * [[Azure Marketplace]]
 * [[LLaMA]]
+* [[読書/Sales is]]
 * [[読書/スクラム]]
 * [[読書/クラウドアプリケーション10の設計原則]]
 * [[読書/熟睡者]]
